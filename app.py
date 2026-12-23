@@ -679,8 +679,8 @@ with tab1:
             "advertising, overhead, and infrastructure, accordingly."
         )
         st.markdown(
-            "Each quarter, we will update the ECSAI (pronounced EE-say) with new data, on a rolling six "
-            "months basis. Simultaneously, we will drop an Index Report, on [Media War & Peace](https://eshap.substack.com/), "
+            "We will update the index with new data, every six months."
+            "Simultaneously, we will drop an Index Report, on [Media War & Peace](www.eshap.tv), "
             "with deep analysis of the data and the trends, right here on Substack."
         )
         st.markdown(
